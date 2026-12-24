@@ -20,6 +20,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [BackendBench](https://github.com/meta-pytorch/BackendBench) - Evaluation suite for custom PyTorch operator kernels written by people or LLMs, with edge-case correctness tests from PyTorch's OpInfo and FACTO suites.
 - [FlashInfer-Bench](https://github.com/flashinfer-ai/flashinfer-bench) - Benchmark suite and workflow for checking and comparing LLM-serving kernels, including AI-generated ones, against reference implementations.
 - [gpuemu-corpus](https://github.com/skelf-labs/gpuemu-corpus) - 26-op corpus of correct GPU kernels and LLM-style buggy variants that a one-shape tolerance check passes, with fp64 references and experiment drivers (maintained by the list authors).
+- [KernelAgent](https://github.com/meta-pytorch/KernelAgent) - Agent pipeline that turns PyTorch programs into Triton kernels and verifies them at runtime against the reference.
 - [KernelBench](https://github.com/ScalingIntelligence/KernelBench) - Benchmark of PyTorch workloads for testing whether LLMs can write correct and fast GPU kernels.
 - [robust-kbench](https://github.com/SakanaAI/robust-kbench) - Benchmark for LLM-generated CUDA kernels that varies input shapes and checks for exploits that fool simpler correctness tests.
 - [TritonBench](https://github.com/thunlp/TritonBench) - Benchmark of operator-generation tasks for checking whether LLMs can write correct and efficient Triton kernels.
